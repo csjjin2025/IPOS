@@ -1,0 +1,24 @@
+# IPOS - Investment Prompt Optimization System
+# Python 3.10+
+
+# Data Collection
+yfinance>=0.2.36
+pandas>=2.0.0
+numpy>=1.24.0
+
+# LLM Clients
+openai>=1.0.0
+anthropic>=0.18.0
+
+# Statistics
+scipy>=1.10.0
+
+# Testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+
+# Optional: FRED API
+fredapi>=0.5.0
+
+# Optional: RSS/News
+feedparser>=6.0.0
